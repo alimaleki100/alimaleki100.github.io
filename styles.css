@@ -2,7 +2,7 @@
 *{box-sizing:border-box;margin:0}body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--navy);line-height:1.6}
 .sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{border-bottom:1px solid var(--line)}nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header{border-bottom:1px solid var(--line);position:relative;z-index:50}nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
 .logo{letter-spacing:.25em;font-weight:700;color:var(--navy);text-decoration:none}
 .links a{color:var(--navy);text-decoration:none;margin-left:28px;font-size:15px}.links a.active{color:var(--gold);font-weight:700}
 .btn{display:inline-block;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px}
