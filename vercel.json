@@ -1,0 +1,76 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/about.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/consulting.html",
+      "destination": "/consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/consulting-fa.html",
+      "destination": "/consulting/",
+      "permanent": true
+    },
+    {
+      "source": "/work.html",
+      "destination": "/work/",
+      "permanent": true
+    },
+    {
+      "source": "/writing.html",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/writing",
+      "destination": "/about/",
+      "permanent": true
+    },
+    {
+      "source": "/fa.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/fa",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/work/global-sourcing-data-product.html",
+      "destination": "/work/global-sourcing-data-product/",
+      "permanent": true
+    },
+    {
+      "source": "/work/snapp-order-center.html",
+      "destination": "/work/snapp-order-center/",
+      "permanent": true
+    },
+    {
+      "source": "/work/icadb.html",
+      "destination": "/work/icadb/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}
