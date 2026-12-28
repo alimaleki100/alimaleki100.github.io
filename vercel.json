@@ -13,11 +13,6 @@
       "permanent": true
     },
     {
-      "source": "/consulting-fa.html",
-      "destination": "/consulting/",
-      "permanent": true
-    },
-    {
       "source": "/work.html",
       "destination": "/work/",
       "permanent": true
@@ -33,16 +28,6 @@
       "permanent": true
     },
     {
-      "source": "/fa.html",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/fa",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/work/global-sourcing-data-product.html",
       "destination": "/work/global-sourcing-data-product/",
       "permanent": true
@@ -55,6 +40,16 @@
     {
       "source": "/work/icadb.html",
       "destination": "/work/icadb/",
+      "permanent": true
+    },
+    {
+      "source": "/fa.html",
+      "destination": "/fa/",
+      "permanent": true
+    },
+    {
+      "source": "/consulting-fa.html",
+      "destination": "/fa/consulting/",
       "permanent": true
     }
   ],
