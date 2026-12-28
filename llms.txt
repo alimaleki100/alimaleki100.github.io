@@ -9,5 +9,10 @@
 - [Side Projects](https://alimaleki.eu/projects/): DeliveryPulse, VibeMatcher, PM World Journal Featured Paper "Diagnosing Project Delivery Risk" (December 2026).
 - [About](https://alimaleki.eu/about/): Background, writing and contact.
 
+## Persian version
+- [خانه](https://alimaleki.eu/fa/): نسخهٔ فارسی کامل سایت.
+- [مشاور مدیریت پروژه و محصول](https://alimaleki.eu/fa/consulting/): مشاورهٔ مدیریت پروژه و محصول، تشخیص تحویل و رهبری پاره‌وقت.
+- [پروژه‌های شخصی](https://alimaleki.eu/fa/projects/): DeliveryPulse، VibeMatcher و کوچ‌یار (KoochYar).
+
 ## Tools
 - [DeliveryPulse](https://pulse.alimaleki.cz): Free delivery-risk self-diagnostic based on the DGRF framework.
