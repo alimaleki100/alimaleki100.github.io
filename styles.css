@@ -53,3 +53,17 @@ footer{flex-direction:column;gap:14px}
 .step:last-child:after{content:"↺"}
 @media(max-width:760px){.flow{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){h1{font-size:37px}.stats,.grid3,.grid2,.about-grid{grid-template-columns:1fr}.links{display:none;position:absolute;top:64px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 24px 18px}.links.open{display:block}.links a{display:block;margin:12px 0}.menu-btn{display:block}.cta-band{padding:34px 26px}.hero{padding-top:48px}}
+
+/* Persian / RTL */
+html[dir="rtl"] body{font-family:Vazirmatn,Tahoma,Arial,sans-serif}
+html[dir="rtl"] .sans{font-family:Vazirmatn,Tahoma,Arial,sans-serif}
+html[dir="rtl"] .links a{margin-left:0;margin-right:28px}
+html[dir="rtl"] footer a{margin-left:0;margin-right:20px}
+html[dir="rtl"] .kicker,html[dir="rtl"] .card .meta{letter-spacing:0}
+html[dir="rtl"] h1{line-height:1.25;letter-spacing:0}
+html[dir="rtl"] .giant{margin:24px -6px 0 0;direction:ltr;text-align:right}
+html[dir="rtl"] .card ul{margin:14px 18px 0 0}
+html[dir="rtl"] .step{padding:20px 0 24px 18px}
+html[dir="rtl"] .step:after{content:"←";right:auto;left:8px}
+html[dir="rtl"] .step:last-child:after{content:"↺"}
+@media(max-width:760px){html[dir="rtl"] .links a{margin:12px 0}}
