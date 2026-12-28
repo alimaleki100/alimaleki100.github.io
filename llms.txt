@@ -1,0 +1,13 @@
+# Ali Maleki
+
+> Ali Maleki (علی ملکی) is a data product and delivery leader based in Brno, Czech Republic. PMP and PRINCE2 Agile certified, Executive MBA. Currently Data Project Manager at Atlas Copco; previously Data Product Manager at Snapp!.
+
+## Pages
+- [Home](https://alimaleki.eu/): Portfolio and selected work.
+- [Consulting](https://alimaleki.eu/consulting/): Delivery Diagnostic and fractional delivery leadership for data and digital initiatives. Brno hybrid, remote across the EU.
+- [Work](https://alimaleki.eu/work/): Case studies — Atlas Copco sourcing analytics, Snapp! Order Center, Iran Comprehensive Agriculture Database.
+- [Side Projects](https://alimaleki.eu/projects/): DeliveryPulse, VibeMatcher, PM World Journal Featured Paper "Diagnosing Project Delivery Risk" (December 2026).
+- [About](https://alimaleki.eu/about/): Background, writing and contact.
+
+## Tools
+- [DeliveryPulse](https://pulse.alimaleki.cz): Free delivery-risk self-diagnostic based on the DGRF framework.
