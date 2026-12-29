@@ -35,7 +35,7 @@ footer a{color:var(--muted);margin-left:20px}.menu-btn{display:none;background:n
 .prose p{margin-bottom:18px;font-size:18px;color:#2c4156}.prose h2{margin-top:38px}
 .faq div{border-top:1px solid var(--line);padding:20px 0}.faq b{font-size:18px}.faq p{color:var(--muted);margin-top:6px}
 
-.giant{font-size:11vw;font-weight:800;letter-spacing:-.05em;line-height:.85;margin:24px 0 0 -6px;white-space:nowrap}.giant span{color:#e2001a}
+.giant{font-size:8.5vw;font-weight:800;letter-spacing:-.05em;line-height:.85;margin:24px 0 0 -6px;white-space:nowrap}.giant span{color:#e2001a}
 .hero-grid{background-image:linear-gradient(#f0f0f0 1px,transparent 1px),linear-gradient(90deg,#f0f0f0 1px,transparent 1px);background-size:72px 72px;padding:6px 0 44px}
 @keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}.hero h1,.hero p{animation:up .8s ease both}
 .marquee{border-top:2px solid #111;border-bottom:2px solid #111;overflow:hidden;padding:11px 0}
