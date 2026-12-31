@@ -86,3 +86,5 @@ html[dir="rtl"] .hook h3{font-size:26px}
   .proof-grid{grid-template-columns:1fr}
   .hook{padding:26px}
 }
+.btn-red{background:var(--gold);color:#fff}
+.cta-band .btn-outline{border-color:#fff;color:#fff}
