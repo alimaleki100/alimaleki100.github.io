@@ -67,24 +67,3 @@ html[dir="rtl"] .step{padding:20px 0 24px 18px}
 html[dir="rtl"] .step:after{content:"←";right:auto;left:8px}
 html[dir="rtl"] .step:last-child:after{content:"↺"}
 @media(max-width:760px){html[dir="rtl"] .links a{margin:12px 0}}
-
-/* Consulting page new structure — additions to styles.css */
-.card .when{margin-top:14px;font-size:15px;color:var(--muted)}
-.card .out{margin-top:8px;font-size:15px;color:var(--muted)}
-.card:hover .when,.card:hover .out{color:#bbb}
-.hook{border:2px solid #111;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
-.hook h3{font-size:27px;margin:6px 0 8px}
-.hook p{color:var(--muted);max-width:620px;font-size:16px}
-.proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
-.proof-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.proof b{display:block;font-size:17px;margin-bottom:6px}
-.proof span{color:var(--muted);font-size:15px}
-.mentoring{font-size:15px;color:var(--muted);padding:0 0 44px}
-.mentoring a{color:var(--navy);font-weight:700}
-html[dir="rtl"] .hook h3{font-size:26px}
-@media(max-width:760px){
-  .proof-grid{grid-template-columns:1fr}
-  .hook{padding:26px}
-}
-.btn-red{background:var(--gold);color:#fff}
-.cta-band .btn-outline{border-color:#fff;color:#fff}
